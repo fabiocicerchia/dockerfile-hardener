@@ -1,7 +1,8 @@
 {
   "Exclude": [
     "^LICENSE$",
-    "^tests/golden/"
+    "^apply\\-settings\\.sh$",
+    "^check\\-drift\\.sh$"
   ],
   "Disable": {
     "IndentSize": true
