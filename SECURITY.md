@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-dockerfile-hardener` receives security fixes.
+Only the latest release of `dockerfile-hardener` receives security fixes.
 
 ## Reporting a vulnerability
 
